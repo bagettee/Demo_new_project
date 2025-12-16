@@ -1,0 +1,114 @@
+{
+  "_comment_instruction": "Конфигурация документации",
+  "_comment_usage": "Этот файл автоматически обновляется скриптами. Можно редактировать вручную для тонкой настройки.",
+  "title": "tech_doc_test.md",
+  "_comment_title_settings": "Настройки заголовка",
+  "title_style": {
+    "_comment": "Параметры форматирования титульного заголовка",
+    "font_family": "Arial",
+    "font_size": 20,
+    "bold": true,
+    "color": "#000000",
+    "alignment": "center",
+    "space_before": 24,
+    "space_after": 12
+  },
+  "_comment_output": "Настройки вывода",
+  "output_prefix": "tech_doc_test",
+  "base_path": "docs",
+  "_comment_output_note": "Префикс для имени файла. Итоговое имя: tech_doc_test.md_ДД.ММ.ГГГГ_ЧЧ.ММ.СС.docx",
+  "_comment_text_settings": "Настройки текста",
+  "text": {
+    "_comment": "Параметры форматирования обычного текста",
+    "font_family": "Arial",
+    "font_size": 11,
+    "bold": false,
+    "italic": false,
+    "color": "#000000",
+    "alignment": "left",
+    "_alignment_options": "justify (по ширине), left (по левому краю), right (по правому краю), center (по центру)",
+    "line_spacing": 1.15,
+    "_line_spacing_note": "1.0 = одинарный, 1.15 = полуторный, 2.0 = двойной"
+  },
+  "_comment_heading_settings": "Настройки заголовков",
+  "headings": {
+    "_comment": "Общие настройки для всех заголовков",
+    "font_family": "Arial",
+    "bold": true,
+    "color": "#000000",
+    "h1": {
+      "_comment": "Заголовок уровня 1 (# Заголовок)",
+      "font_size": 18,
+      "alignment": "left",
+      "space_before": 18,
+      "space_after": 12
+    },
+    "h2": {
+      "_comment": "Заголовок уровня 2 (## Подзаголовок)",
+      "font_size": 16,
+      "alignment": "left",
+      "space_before": 14,
+      "space_after": 10
+    },
+    "h3": {
+      "_comment": "Заголовок уровня 3 (### Под-подзаголовок)",
+      "font_size": 14,
+      "alignment": "left",
+      "space_before": 12,
+      "space_after": 8
+    },
+    "h4": {
+      "_comment": "Заголовок уровня 4 (#### Мелкий заголовок)",
+      "font_size": 12,
+      "alignment": "left",
+      "space_before": 10,
+      "space_after": 6
+    }
+  },
+  "_comment_table_settings": "Настройки таблиц",
+  "tables": {
+    "_comment": "Параметры форматирования таблиц (отдельно от обычного текста)",
+    "font_family": "Arial",
+    "font_size": 10,
+    "color": "#000000",
+    "style": "Table Grid",
+    "header_bold": true,
+    "header_alignment": "center",
+    "cell_alignment": "left",
+    "_available_styles": "Light Grid Accent 1, Medium Shading 1 Accent 1, Light List Accent 1",
+    "_alignment_options": "left, center, right, justify"
+  },
+  "_comment_code_settings": "Кодоблоки",
+  "code": {
+    "_comment": "Параметры форматирования блоков кода",
+    "font_family": "Courier New",
+    "font_size": 12,
+    "alignment": "left",
+    "left_indent_inches": 0,
+    "right_indent_inches": 0,
+    "background_color": "#f5f5f5"
+  },
+  "_comment_list_settings": "Настройки списков",
+  "lists": {
+    "_comment": "Параметры форматирования маркированных и нумерованных списков",
+    "spacing_after": 3,
+    "font_family": "Arial",
+    "font_size": 11,
+    "alignment": "left"
+  },
+  "_comment_files": "Список файлов",
+  "files": [
+    "01_test1.md",
+    "02_test2.md",
+    "03_test4.md",
+    "04_test5.md",
+    "05_test7.md",
+    "06_test8.md",
+    "07_test9.md",
+    "08_test10.md",
+    "09_test6.md",
+    "10_test3.md",
+    "11_test11.md",
+    "12_test12.md"
+  ]
+}
