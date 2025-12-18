@@ -100,7 +100,7 @@
   "files": [
     "01_test1.md",
     "02_test2.md",
-    "03_test4.md",
+    "03_privet.md",
     "04_test5.md",
     "05_test7.md",
     "06_test8.md",
@@ -109,6 +109,8 @@
     "09_test6.md",
     "10_test3.md",
     "11_test11.md",
-    "12_test12.md"
+    "12_test12.md",
+    "13_Test_example.md",
+    "14_techdoc_test.md"
   ]
 }
