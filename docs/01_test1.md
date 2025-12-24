@@ -3,6 +3,7 @@
 
 ```json
 {
+  "token": "value",
   "key": "value"
 }
 ```
