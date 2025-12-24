@@ -3,7 +3,9 @@
 
 ```json
 {
-  "key": "value"
+  "token": "value",
+  "key": "value",
+  "status": "value"
 }
 ```
 
