@@ -81,7 +81,7 @@
       </console-settings>
     </option>
   </component>
-  <component name="RunManager" selected="Python.merge_md_to_single_file">
+  <component name="RunManager" selected="Python.md_to_docx">
     <configuration name="md_to_docx" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Demo_new_project" />
       <option name="ENV_FILES" value="" />
@@ -190,10 +190,10 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.md_to_docx" />
         <item itemvalue="Python.merge_md_to_single_file" />
         <item itemvalue="Python.split_md_document" />
         <item itemvalue="Python.sync_renumber" />
-        <item itemvalue="Python.md_to_docx" />
         <item itemvalue="Python.md_to_docx" />
       </list>
     </recent_temporary>
